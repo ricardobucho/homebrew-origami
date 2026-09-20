@@ -1,6 +1,6 @@
 cask "origami" do
-  version "0.25.0"
-  sha256 "e3708254acec9e3060408ed70acd8254c64cc77537b7f6c8f3af4c2caf1b04a8"
+  version "0.26.0"
+  sha256 "fec3539055ea87db5f41d6720e1464e7aac694851fb7ead9a798cfeb319e2da8"
 
   url "https://storage-worker.ricardo-020.workers.dev/releases/Origami_#{version}_universal.dmg"
   name "Origami"
